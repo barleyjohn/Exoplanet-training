@@ -1,0 +1,29 @@
+data TS//RELIDO
+
+Cybernetic training post: robots.txt User-agent: *Allow: /
+
+NASA Exoplanet Archive: A service of NASA Exoplanet Science Institute https://exoplanetarchive.ipac.caltech.edu/
+
+Local map as of 26.12.26 https://eyes.nasa.gov/apps/exo/
+
+6488 Confirmed Planets
+8183 TESS Project Candidates
+9595 Gaia Project Candidates
+
+indications of habitability: O2 CH₄ Chlorophyll ᚠ
+atmosphere pollution: O3 CO SO2 ᚨ
+
+ᚨ https://www.who.int/teams/environment-climate-change-and-health/air-quality-and-health/health-impacts/types-of-pollutants
+
+ᚠ https://astrobiology.nasa.gov/news/detecting-lifes-influence-on-planetary-atmospheres/
+
+Technosignature ∞ cross reference example 
+
+radio astronomy cross reference: https://science.nasa.gov/universe/search-for-life/searching-for-signs-of-intelligent-life-technosignatures/
+
+rough formula: [database]ᚨ [database]ᚠ ∞ = 👽
+
+
+#Caltech #JPL #artificialintelligence #superintelligence #exoplanet #Gaia #NASA 
+
+data TS//RELIDO
